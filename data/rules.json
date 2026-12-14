@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Plastic packaging EPR",
+    "sector": "Waste",
+    "summary": "Research scope: producer responsibility for plastic packaging waste.",
+    "hindi": "प्लास्टिक पैकेजिंग कचरे के लिए उत्पादक की जिम्मेदारी का अध्ययन।",
+    "source": "https://cpcb.nic.in/"
+  },
+  {
+    "title": "Carbon Credit Trading Scheme",
+    "sector": "Carbon markets",
+    "summary": "Research scope: the framework for carbon credit trading in India.",
+    "hindi": "भारत में कार्बन क्रेडिट व्यापार की व्यवस्था का अध्ययन।",
+    "source": "https://beeindia.gov.in/"
+  },
+  {
+    "title": "Greenhouse Gases Emission Intensity Target Rules 2025",
+    "sector": "Industrial emissions",
+    "summary": "Research scope: greenhouse gas emission intensity targets.",
+    "hindi": "ग्रीनहाउस गैस उत्सर्जन तीव्रता लक्ष्यों का अध्ययन।",
+    "source": "https://moef.gov.in/"
+  },
+  {
+    "title": "Green Credit Rules",
+    "sector": "Green incentives",
+    "summary": "Research scope: incentives for environmental activities.",
+    "hindi": "पर्यावरणीय गतिविधियों के प्रोत्साहन का अध्ययन।",
+    "source": "https://moef.gov.in/"
+  }
+]
